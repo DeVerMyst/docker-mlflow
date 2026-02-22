@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/GITHUB/docker-mlflow/artifacts/0/55c3a2489b284ec8b9f97902039c5822/artifacts
+end_time: 1740145393105
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 55c3a2489b284ec8b9f97902039c5822
+run_name: marvelous-moth-899
+run_uuid: 55c3a2489b284ec8b9f97902039c5822
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1740145393034
+status: 3
+tags: []
+user_id: anton

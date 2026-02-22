@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/GITHUB/docker-mlflow/artifacts/0/7f118e8ee1fa4c96bdf5e4dd20c4c8eb/artifacts
+end_time: 1740145388878
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 7f118e8ee1fa4c96bdf5e4dd20c4c8eb
+run_name: unequaled-wasp-262
+run_uuid: 7f118e8ee1fa4c96bdf5e4dd20c4c8eb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1740145388810
+status: 3
+tags: []
+user_id: anton

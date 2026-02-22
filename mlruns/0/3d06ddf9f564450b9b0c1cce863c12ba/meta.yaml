@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/GITHUB/docker-mlflow/artifacts/0/3d06ddf9f564450b9b0c1cce863c12ba/artifacts
+end_time: 1740145392269
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 3d06ddf9f564450b9b0c1cce863c12ba
+run_name: rogue-penguin-886
+run_uuid: 3d06ddf9f564450b9b0c1cce863c12ba
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1740145392193
+status: 3
+tags: []
+user_id: anton

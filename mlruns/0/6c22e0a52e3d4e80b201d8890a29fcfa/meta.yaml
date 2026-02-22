@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/GITHUB/docker-mlflow/artifacts/0/6c22e0a52e3d4e80b201d8890a29fcfa/artifacts
+end_time: 1740145393694
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 6c22e0a52e3d4e80b201d8890a29fcfa
+run_name: lyrical-steed-476
+run_uuid: 6c22e0a52e3d4e80b201d8890a29fcfa
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1740145393607
+status: 3
+tags: []
+user_id: anton

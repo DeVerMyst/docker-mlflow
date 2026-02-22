@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/GITHUB/docker-mlflow/artifacts/0/7027ee35ed464ea3ae81213724bdb42e/artifacts
+end_time: 1740145392796
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 7027ee35ed464ea3ae81213724bdb42e
+run_name: defiant-fowl-774
+run_uuid: 7027ee35ed464ea3ae81213724bdb42e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1740145392722
+status: 3
+tags: []
+user_id: anton

@@ -1,0 +1,34 @@
+services:
+  api:
+    build: ./app
+    container_name: fast_api_client
+    ports:
+      - "8000:8000"
+    depends_on:
+      - mlflow
+    environment:
+      # Utilisation du nom du service "mlflow" pour la communication interne
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+    networks:
+      - ml_network
+
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:v2.9.2
+    container_name: mlflow_server
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./mlflow_data:/app/mlflow_data # Volume pour la base SQLite et les artefacts
+    networks:
+      - ml_network
+    # Commande pour lancer le serveur avec SQLite et stockage local
+    command: >
+      mlflow server 
+      --host 0.0.0.0 
+      --port 5000 
+      --backend-store-uri sqlite:///app/mlflow_data/mlflow.db 
+      --default-artifact-root /app/mlflow_data/artifacts
+
+networks:
+  ml_network:
+    driver: bridge

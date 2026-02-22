@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/GITHUB/docker-mlflow/artifacts/0/15d875775b7e444da9ab3fe906099849/artifacts
+end_time: 1740145391126
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 15d875775b7e444da9ab3fe906099849
+run_name: resilient-squid-448
+run_uuid: 15d875775b7e444da9ab3fe906099849
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1740145391057
+status: 3
+tags: []
+user_id: anton
